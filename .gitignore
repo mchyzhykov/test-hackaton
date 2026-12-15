@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter & editors
+.ipynb_checkpoints/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets & local config
+.env
+*.key
+
+# Large raw/interim data (за потреби скоригуйте під умови завдання)
+data/raw/*.csv
+*.zip
